@@ -197,6 +197,7 @@
 - [Ritn3D](https://www.ritn3d.com/) - AI floor plan to 3D model converter. Upload a PDF, JPG, or PNG floor plan and get a walkable 3D interior model in under 2 minutes. Free tier, native iOS and Android apps, web app, and share-via-browser-link with no install for the recipient.
 - [voxelyo](https://voxelyo.com) - AI photo enhancement subscription for Airbnb, Vrbo, and real estate listing photos, with denoising, sharpening, upscaling, and color correction on a flat unlimited plan.
 - [Immoviewer](https://www.immoviewer.com/) - 3D virtual tour and floor-plan platform for real estate agents and their clients.
+- [Photo Walkthrough](https://plotlume-walkthrough.pages.dev) - Turns a folder of listing photos into a walkthrough video with a pan or zoom on each shot and crossfades between them, in 16:9 and 9:16 from one run. Free in the browser with no signup, and the photos are never uploaded. Open source: https://github.com/plotlumestudio/photo-walkthrough
 
 ### Foundational Geospatial & Urban Data
 
